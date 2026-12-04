@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Juliana778fotoosss</title>
+
+    <link rel="preconnect" href="https://i.postimg.cc" crossorigin>
+    <link rel="preconnect" href="https://cdn.smrt-content.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+
+    <meta content="https://i.postimg.cc/G27YP0rL/1010542054254.jpg" property="og:image">
+
+    <link rel="stylesheet" href="https://cdn.smrt-content.com/assets/1004/css/index.css">
+    <link rel="shortcut icon" href="https://cdn.jmpcdn.com/assets/3420/images/2.ico" type="image/x-icon">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            overflow-x: hidden;
+            background-color: #000;
+        }
+
+        /* GIF / Video de fondo 100% visible y sin filtros oscuros */
+        #VideoBg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+            z-index: 0;
+            opacity: 1;
+            filter: none;
+        }
+
+        /* Viñeta ultra sutil solo en los bordes superior e inferior para el texto */
+        .edge-vignette {
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+            background: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.25) 0%,
+                rgba(0, 0, 0, 0) 25%,
+                rgba(0, 0, 0, 0) 65%,
+                rgba(0, 0, 0, 0.55) 100%
+            );
+        }
+
+        /* Encabezado flotante minimalista */
+        .top-badge {
+            position: relative;
+            z-index: 2;
+            margin-top: 22px;
+            padding: 6px 16px;
+            border-radius: 999px;
+            background: rgba(0, 0, 0, 0.22);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            color: #ffffff;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: #10b981;
+            box-shadow: 0 0 8px #10b981;
+            animation: pulseDot 1.5s infinite;
+        }
+
+        @keyframes pulseDot {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.4); opacity: 0.6; }
+        }
+
+        /* Contenedor central totalmente transparente (sin caja opaca) */
+        .wrap {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 540px;
+            padding: 20px;
+            margin: auto 0 10px 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+
+        .step-block {
+            background: transparent;
+            border: none;
+            box-shadow: none;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            padding: 15px 10px;
+            text-align: center;
+        }
+
+        /* Texto flotante con contorno/sombra nítida para leerse sobre cualquier fondo */
+        .question-title {
+            font-size: 1.75rem;
+            line-height: 1.3;
+            font-weight: 800;
+            margin-bottom: 24px;
+            color: #ffffff;
+            text-shadow:
+                0 2px 4px rgba(0, 0, 0, 0.95),
+                0 4px 16px rgba(0, 0, 0, 0.85),
+                0 0 2px rgba(0, 0, 0, 1);
+            letter-spacing: 0.3px;
+        }
+
+        .buttons-block {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        /* Botones translúcidos con borde brillante */
+        .step-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            max-width: 340px;
+            padding: 15px 26px;
+            font-size: 1.35rem;
+            font-weight: 800;
+            text-align: center;
+            text-decoration: none;
+            color: #ffffff;
+            background: rgba(16, 185, 129, 0.72);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border: 1.5px solid rgba(255, 255, 255, 0.55);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 6px 22px rgba(0, 0, 0, 0.45);
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+            letter-spacing: 0.8px;
+        }
+
+        /* Botón secundario (NO) aún más transparente estilo cristal */
+        .step-btn.btn-secondary {
+            background: rgba(255, 255, 255, 0.16);
+            border: 1.5px solid rgba(255, 255, 255, 0.45);
+        }
+
+        .step-btn:hover, .step-btn:active {
+            transform: scale(1.04);
+            background: rgba(16, 185, 129, 0.92);
+            box-shadow: 0 8px 26px rgba(16, 185, 129, 0.65);
+        }
+
+        .step-btn.btn-secondary:hover, .step-btn.btn-secondary:active {
+            background: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Pie de página legal transparente */
+        .legal-footer {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 680px;
+            padding: 10px 16px 16px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.92);
+            font-size: 0.75rem;
+            line-height: 1.4;
+            background: transparent;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+        }
+
+        .legal-links {
+            margin-top: 5px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .legal-links button {
+            background: none;
+            border: none;
+            color: #6ee7b7;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-decoration: underline;
+            cursor: pointer;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+        }
+
+        /* Ventana modal de términos y privacidad */
+        .legal-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(5px);
+            justify-content: center;
+            align-items: center;
+            padding: 18px;
+        }
+
+        .legal-modal.active {
+            display: flex;
+        }
+
+        .legal-modal-content {
+            background: rgba(20, 20, 20, 0.92);
+            color: #f3f4f6;
+            max-width: 540px;
+            width: 100%;
+            max-height: 80vh;
+            overflow-y: auto;
+            border-radius: 18px;
+            padding: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: left;
+        }
+
+        .legal-modal-content h3 {
+            color: #34d399;
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+
+        .legal-modal-content p {
+            font-size: 0.9rem;
+            line-height: 1.55;
+            margin-bottom: 12px;
+            color: #d1d5db;
+        }
+
+        .close-modal-btn {
+            background: #059669;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        @media (min-width: 768px) {
+            .wrap {
+                max-width: 620px;
+                margin: auto;
+            }
+            .question-title {
+                font-size: 2.1rem;
+            }
+            .buttons-block {
+                flex-direction: row;
+            }
+            .step-btn {
+                width: 46%;
+                font-size: 1.45rem;
+            }
+            #step-2 .step-btn {
+                width: 80%;
+            }
+        }
+    </style>
+
+    <link rel="me" href="https://www.blogger.com/profile/11370574126181871540" />
+    <meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
+    <meta name='google-adsense-platform-domain' content='blogspot.com'/>
+
+    <script type="text/javascript" language="javascript">
+      adsbygoogle = window.adsbygoogle || [];
+      if (typeof adsbygoogle.requestNonPersonalizedAds === 'undefined') {
+        adsbygoogle.requestNonPersonalizedAds = 1;
+      }
+    </script>
+</head>
+<body>
+    <!-- GIF / Video de fondo 100% visible en pantalla completa -->
+    <img src="https://i.postimg.cc/XJv9mN79/Microsoft-Teams-video1412424.gif" id="VideoBg" alt="Background GIF" fetchpriority="high" loading="eager">
+
+    <!-- Degradado invisible en el centro, solo suaviza los bordes superior e inferior -->
+    <div class="edge-vignette"></div>
+
+    <!-- Indicador superior minimalista -->
+    <div class="top-badge">
+        <span class="live-dot"></span>
+        <span>En línea ahora</span>
+    </div>
+
+    <!-- Contenido flotante sin caja opaca -->
+    <div class="wrap">
+        <div class="step-block">
+            <div class="step-item" id="step-1" style="display: block;">
+                <div class="question-title">ofreeezzccoo seeervicioos por nochee, eres mayor de 18?</div>
+                <div class="buttons-block">
+                    <button type="button" class="step-btn submit-btn" onclick="nextStep()">SI</button>
+                    <button type="button" class="step-btn btn-secondary submit-btn" onclick="nextStep()">NO</button>
+                </div>
+            </div>
+
+            <div class="step-item" id="step-2" style="display: none;">
+                <div class="question-title">presiona CONTINUAR abajo y HAZ tu registro GRAATUIOS Para Poder verlas en Directo</div>
+                <div class="buttons-block">
+                    <a href="https://lairlandes.blogspot.com" class="step-btn submit-btn tr-submit-button showmail">CONTNUAR</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pie de página legal transparente -->
+    <footer class="legal-footer">
+        <div>
+            Aviso: Sitio dirigido exclusivamente a mayores de 18 años. Al continuar, aceptas los términos de uso y la política de privacidad.
+        </div>
+        <div class="legal-links">
+            <button type="button" onclick="openLegalModal('terms')">Términos y Condiciones</button>
+            <button type="button" onclick="openLegalModal('privacy')">Política de Privacidad</button>
+            <button type="button" onclick="openLegalModal('cookies')">Cookies y Edad (+18)</button>
+        </div>
+    </footer>
+
+    <!-- Modal de información legal -->
+    <div id="legalModal" class="legal-modal" onclick="closeLegalModal(event)">
+        <div class="legal-modal-content" onclick="event.stopPropagation()">
+            <h3 id="legalTitle">Términos y Condiciones</h3>
+            <div id="legalBody"></div>
+            <button type="button" class="close-modal-btn" onclick="hideLegalModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.smrt-content.com/assets/1004/js/jquery.min.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/device.min.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/custom.js"></script>
+    <script src="https://cdn.smrt-content.com/assets/1004/js/backoffer.js"></script>
+
+    <script type="text/javascript">
+        function nextStep() {
+            document.getElementById('step-1').style.display = 'none';
+            document.getElementById('step-2').style.display = 'block';
+        }
+
+        const legalTexts = {
+            terms: {
+                title: 'Términos y Condiciones de Uso',
+                body: `
+                    <p>El acceso a este sitio web y a sus enlaces externos está destinado únicamente a personas mayores de edad legal (18 años o más) según la legislación de su país o región.</p>
+                    <p>El usuario es responsable del uso que haga del contenido y de los servicios o sitios externos a los que sea redirigido. Nos reservamos el derecho de modificar estos términos en cualquier momento.</p>
+                `
+            },
+            privacy: {
+                title: 'Política de Privacidad',
+                body: `
+                    <p>Respetamos tu privacidad. Esta página de acceso no solicita datos personales sensibles directamente en este formulario inicial; cualquier registro posterior se realiza bajo las políticas del sitio de destino.</p>
+                    <p>Se pueden recopilar datos técnicos básicos de navegación (como tipo de navegador o resolución de pantalla) con fines de funcionamiento y medición.</p>
+                `
+            },
+            cookies: {
+                title: 'Aviso de Edad (+18) y Cookies',
+                body: `
+                    <p>Al interactuar con esta página declaras tener al menos 18 años cumplidos y contar con capacidad legal para acceder a contenido para adultos o servicios en línea.</p>
+                    <p>Este sitio utiliza tecnologías de almacenamiento local y cookies técnicas para mejorar la experiencia de usuario y el funcionamiento de la interfaz.</p>
+                `
+            }
+        };
+
+        function openLegalModal(type) {
+            const item = legalTexts[type];
+            if (!item) return;
+            document.getElementById('legalTitle').textContent = item.title;
+            document.getElementById('legalBody').innerHTML = item.body;
+            document.getElementById('legalModal').classList.add('active');
+        }
+
+        function hideLegalModal() {
+            document.getElementById('legalModal').classList.remove('active');
+        }
+
+        function closeLegalModal(event) {
+            if (event.target.id === 'legalModal') {
+                hideLegalModal();
+            }
+        }
+    </script>
+</body>
+</html>
